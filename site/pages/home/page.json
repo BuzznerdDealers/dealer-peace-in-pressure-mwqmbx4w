@@ -308,33 +308,11 @@
       "children": []
     },
     {
-      "id": "shared-news-stories",
-      "type": "sharedSection",
-      "props": {
-        "sectionId": "news-stories"
-      },
-      "children": []
-    },
-    {
       "id": "join",
       "type": "sharedSection",
       "props": {
         "sectionId": "join-cta",
         "values": {}
-      },
-      "children": []
-    },
-    {
-      "id": "promo",
-      "type": "sharedSection",
-      "props": {
-        "sectionId": "belly-band",
-        "values": {
-          "art": {
-            "src": "/images/art-poseidon-v2.png",
-            "alt": ""
-          }
-        }
       },
       "children": []
     }

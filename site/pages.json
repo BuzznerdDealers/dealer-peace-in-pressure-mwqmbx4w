@@ -1193,7 +1193,8 @@
     "status": "draft",
     "seo": {
       "ogImage": "/images/art-poseidon-v2.png",
-      "noindex": true
+      "noindex": true,
+      "keywords": []
     },
     "templates": {
       "header": null,

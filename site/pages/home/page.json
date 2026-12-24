@@ -32,8 +32,8 @@
             {
               "name": "Fabien Ducos",
               "photo": {
-                "src": "https://wsrv.nl/?url=www.peaceinpressure.com%2Fefs%2Fwp%2Fdomains%2Fwww.peaceinpressure.com%2Fwp-content%2Fuploads%2Fgravity_forms%2F10-898dab80cc8e5d10da8091227f89c43d%2F2025%2F09%2FIMG_6875.jpeg&w=260&h=260&fit=cover&a=attention&q=70&output=jpg",
-                "alt": ""
+                "src": "https://vendure.buzznerdrv.com/assets/source/35/626232106_17871543141536960_4319529787202657529_n.jpg",
+                "alt": "626232106_17871543141536960_4319529787202657529_n.jpg"
               }
             },
             {
@@ -81,15 +81,15 @@
             {
               "name": "Victoria Deonarine",
               "photo": {
-                "src": "https://wsrv.nl/?url=www.peaceinpressure.com%2Fefs%2Fwp%2Fdomains%2Fwww.peaceinpressure.com%2Fwp-content%2Fuploads%2Fgravity_forms%2F10-898dab80cc8e5d10da8091227f89c43d%2F2025%2F10%2FPIP-Background-Pic-Victoria-Deonarine.jpg&w=260&h=260&fit=cover&a=attention&q=70&output=jpg",
-                "alt": ""
+                "src": "https://vendure.buzznerdrv.com/assets/source/78/905941967_17929957776432690_5044798610341779786_n.jpg",
+                "alt": "Victoria Deonarine"
               }
             },
             {
               "name": "Eric Pan",
               "photo": {
-                "src": "https://wsrv.nl/?url=www.peaceinpressure.com%2Fefs%2Fwp%2Fdomains%2Fwww.peaceinpressure.com%2Fwp-content%2Fuploads%2Fgravity_forms%2F10-898dab80cc8e5d10da8091227f89c43d%2F2025%2F10%2FIMG_1267-2.JPG&w=260&h=260&fit=cover&a=attention&q=70&output=jpg",
-                "alt": ""
+                "src": "https://vendure.buzznerdrv.com/assets/source/44/624122071_17870308851536960_6465687080341246851_n.jpg",
+                "alt": "Eric Pan"
               }
             },
             {
@@ -116,8 +116,8 @@
             {
               "name": "Kim Dahlgren",
               "photo": {
-                "src": "https://wsrv.nl/?url=www.peaceinpressure.com%2Fefs%2Fwp%2Fdomains%2Fwww.peaceinpressure.com%2Fwp-content%2Fuploads%2Fgravity_forms%2F10-898dab80cc8e5d10da8091227f89c43d%2F2025%2F10%2FDSC07939-Edit.jpg&w=260&h=260&fit=cover&a=attention&q=70&output=jpg",
-                "alt": ""
+                "src": "https://vendure.buzznerdrv.com/assets/source/42/712429351_18425200066126647_4782666316179770315_n.jpg",
+                "alt": "Kim Dahlgren"
               }
             },
             {
@@ -165,15 +165,15 @@
             {
               "name": "Jacek Polak",
               "photo": {
-                "src": "https://wsrv.nl/?url=www.peaceinpressure.com%2Fefs%2Fwp%2Fdomains%2Fwww.peaceinpressure.com%2Fwp-content%2Fuploads%2Fgravity_forms%2F10-898dab80cc8e5d10da8091227f89c43d%2F2025%2F11%2F20251112-PJ-108.jpg&w=260&h=260&fit=cover&a=attention&q=70&output=jpg",
-                "alt": ""
+                "src": "https://vendure.buzznerdrv.com/assets/source/0b/602428006_17864800584536960_1799689276401881068_n.jpg",
+                "alt": "Jacek Polak"
               }
             },
             {
               "name": "Guillaume Bourdila",
               "photo": {
-                "src": "https://wsrv.nl/?url=www.peaceinpressure.com%2Fefs%2Fwp%2Fdomains%2Fwww.peaceinpressure.com%2Fwp-content%2Fuploads%2Fgravity_forms%2F10-898dab80cc8e5d10da8091227f89c43d%2F2025%2F12%2FDSC01771-guillaume-copy.JPG&w=260&h=260&fit=cover&a=attention&q=70&output=jpg",
-                "alt": ""
+                "src": "https://vendure.buzznerdrv.com/assets/source/71/618814776_17868849102536960_4013916410897361940_n.jpg",
+                "alt": "Guillaume Bourdila"
               }
             },
             {
@@ -207,8 +207,8 @@
             {
               "name": "Philipp Heinzelmann",
               "photo": {
-                "src": "https://wsrv.nl/?url=www.peaceinpressure.com%2Fefs%2Fwp%2Fdomains%2Fwww.peaceinpressure.com%2Fwp-content%2Fuploads%2Fgravity_forms%2F10-898dab80cc8e5d10da8091227f89c43d%2F2025%2F12%2FScreenshot_20251210-132227.png&w=260&h=260&fit=cover&a=attention&q=70&output=jpg",
-                "alt": ""
+                "src": "https://vendure.buzznerdrv.com/assets/source/f3/603021227_17865054537536960_5057947550570927183_n.jpg",
+                "alt": "603021227_17865054537536960_5057947550570927183_n.jpg"
               }
             },
             {
@@ -304,7 +304,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "news",
@@ -333,7 +334,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "join",
@@ -341,7 +343,8 @@
       "props": {
         "sectionId": "join-cta",
         "values": {}
-      }
+      },
+      "children": []
     },
     {
       "id": "promo",
@@ -354,7 +357,8 @@
             "alt": ""
           }
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "partners",
@@ -407,7 +411,8 @@
             }
           ]
         }
-      }
+      },
+      "children": []
     }
   ]
 }
